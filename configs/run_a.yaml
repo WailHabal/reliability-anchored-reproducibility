@@ -1,0 +1,28 @@
+name: canonical_direct_total_masi_08a_and_08cV2
+backbone: convnextv2_base.fcmae
+pretrained: true
+image_size: 320
+minimum_views: 3
+views:
+- front
+- left
+- right
+batch_size: 16
+optimizer: AdamW
+learning_rates:
+  backbone: 5.0e-05
+  head: 0.001
+weight_decay: 0.0001
+loss:
+  name: SmoothL1Loss
+  beta: 1.0
+max_epochs: 250
+patience: 25
+seed: 42
+checkpoint_rule: minimum_validation_RMSE
+public_note: Requires restricted participant-level archive for exact scientific rerun.
+source_scripts:
+- R08A_RunA_EXPORTVAL.py
+- R08C_v2_script.py
+configuration_status: Matches available canonical script constants; not independently
+  frozen on HPC.

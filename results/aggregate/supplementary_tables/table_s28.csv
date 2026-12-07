@@ -1,0 +1,11 @@
+Model,Checkpoint,Epoch,Tuning RMSE,Tuning MAE,Pred. SD,Pred. min,Pred. max,True high n,High recall >18,False-high >18,Tail MAE
+D-lite,best_rmse,1,5.00,3.33,0.03,8.25,8.38,4,0.00,0,8.04
+D-lite,best_tail_mae,8,6.34,4.92,2.91,9.75,19.12,4,0.00,7,4.90
+D-lite,best_composite,3,5.25,4.43,0.53,10.88,13.75,4,0.00,0,5.00
+D-lite,best_high_recall,1,5.00,3.33,0.03,8.25,8.38,4,0.00,0,8.04
+D-lite,last,23,6.05,4.75,2.97,6.00,19.88,4,0.00,4,5.35
+E1,best_rmse,15,4.80,3.47,0.83,8.60,11.60,4,0.00,0,6.46
+E1,best_tail_mae,21,5.61,4.96,1.84,8.45,16.83,4,0.00,0,3.66
+E1,best_composite,12,4.93,3.98,0.29,10.61,11.90,4,0.00,0,5.48
+E1,best_high_recall,15,4.80,3.47,0.83,8.60,11.60,4,0.00,0,6.46
+E1,last,32,7.89,6.00,6.39,6.25,23.16,4,0.00,18,8.09

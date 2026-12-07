@@ -1,0 +1,11 @@
+Symbol,Meaning,Estimate
+σ²_v,Variance of true visit-level severity,18.34
+σ²_r,Variance of stable rater tendencies,11.04
+σ²_res,Two-way residual mean square,14.58
+σ²_ε,"Visit-specific disagreement, per rater (matched subset)",2.71
+k,Raters contributing to a score,3
+"σ²_Δ,true",Variance of true adjacent-visit change (matched),1.41
+R_D,Reliability of the adjacent-change score (matched),0.438
+"ICC(A,k)","Absolute-agreement reliability, mean of k raters",0.682
+"ICC(C,k)","Consistency reliability, mean of k raters",0.790
+MDC₉₅,"Minimal detectable change, 95% confidence (matched)",2.63

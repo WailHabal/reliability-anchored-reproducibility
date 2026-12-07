@@ -1,0 +1,22 @@
+{
+  "title": "Reliability-Anchored Analysis for Quantitative Imaging Biomarkers: Code and Aggregate Results for Automated Melasma Severity Estimation",
+  "upload_type": "software",
+  "description": "Software and aggregate-result release candidate accompanying a melasma severity estimation manuscript. The release contains source code, configurations, synthetic execution fixtures, aggregate non-participant-level result summaries, and provenance records. It contains no participant-level data, VISIA facial images, individual predictions, patient-to-split assignments, high-dimensional embeddings, or trained model checkpoints.",
+  "creators": [
+    {
+      "name": "Habal, Wail",
+      "affiliation": "Ulster University"
+    }
+  ],
+  "version": "1.0.0-candidate",
+  "keywords": [
+    "quantitative imaging biomarkers",
+    "melasma",
+    "MASI",
+    "deep learning",
+    "patient-grouped cross-validation",
+    "reference reliability",
+    "longitudinal responsiveness",
+    "reproducible research"
+  ]
+}

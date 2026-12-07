@@ -1,0 +1,80 @@
+{
+  "status": "AUDIT_COMPLETE_NOT_EQUIVALENCE_CLAIM",
+  "folds": 15,
+  "comparison_rows": 360,
+  "historical_input_hash_matches": {
+    "source": 3,
+    "checkpoint": 15,
+    "cv_files": 120,
+    "s6_files": 60
+  },
+  "path_check": {
+    "status": "PASS",
+    "unique_visits": 361,
+    "unique_images": 1083,
+    "paths_found": 1083,
+    "missing_or_invalid": 0,
+    "fold_visit_instances": 5415,
+    "historical_image_byte_identity_verified": false
+  },
+  "identical_preprocessing_visit_instances": 1918,
+  "tolerance_masi": 0.001,
+  "fp32_s6_order_vs_archived_s6": {
+    "n": 1918,
+    "mae": 8.926277240193778e-06,
+    "rmse": 1.5499621855210512e-05,
+    "max_abs": 0.0002565383911132,
+    "bias": -6.228965067304567e-07,
+    "within_1e_3": 1918
+  },
+  "bf16_cv_order_vs_original_cv": {
+    "n": 1918,
+    "mae": 0.004815574109989468,
+    "rmse": 0.01674650127114597,
+    "max_abs": 0.125,
+    "bias": 0.00029455894474190514,
+    "within_1e_3": 1728
+  },
+  "fp32_cv_order_vs_original_cv": {
+    "n": 1918,
+    "mae": 0.051025876660789476,
+    "rmse": 0.08336433092347532,
+    "max_abs": 1.2496531009674072,
+    "bias": 0.017142287881829293,
+    "within_1e_3": 39
+  },
+  "historical_archived_s6_vs_original_cv": {
+    "n": 1918,
+    "mae": 0.051025441093166375,
+    "rmse": 0.08336444784176192,
+    "max_abs": 1.2496438026428223,
+    "bias": 0.017139548927203714,
+    "within_1e_3": 39
+  },
+  "relative_mae_reduction_bf16_vs_fp32_cv": 0.9056248628122059,
+  "environment": {
+    "python": "3.10.20",
+    "torch": "2.6.0+cu124",
+    "torchvision": "0.21.0+cu124",
+    "timm": "1.0.26",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "sklearn": "1.7.2",
+    "pillow": "12.2.0",
+    "cuda": "12.4",
+    "cudnn": 90100,
+    "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+    "matmul_tf32": false,
+    "cudnn_tf32": true,
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": false,
+    "float32_matmul_precision": "highest"
+  },
+  "historical_environment_match": false,
+  "limits": [
+    "Current image paths and transformed tensors verified; historical image-byte identity not established.",
+    "Archived S6 scalar predictions reproduced within tolerance; full embeddings and downstream final statistical analyses not reproduced by this audit.",
+    "Original CV BF16 outputs not all within tolerance. Batch size/order and forward implementation were changed together; independent effects not isolated.",
+    "No original study results replaced."
+  ]
+}

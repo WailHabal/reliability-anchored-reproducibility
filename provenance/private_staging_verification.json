@@ -1,0 +1,12 @@
+{
+  "status": "PRIVATE_STAGING_READY_NOT_PUBLIC_APPROVAL",
+  "source": "Stage 3 review candidate",
+  "protected_files_unchanged": 322,
+  "python_syntax_files_passed": 46,
+  "unit_tests": "2 passed",
+  "synthetic_mean_predictor_smoke_test": "PASS; constant-predictor correlation and calibration undefined as expected",
+  "automated_privacy_scan": "PASS; heuristic only",
+  "new_scientific_runs": false,
+  "historical_environment_reinstalled": false,
+  "release_approval_pending": true
+}

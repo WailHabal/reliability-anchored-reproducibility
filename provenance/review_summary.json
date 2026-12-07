@@ -1,0 +1,17 @@
+{
+  "source_document": "WH_Supplementary_Material_sent.docx",
+  "source_document_sha256": "01d0d15d135ecf2e313cdb3b61ecf9e29210780511ef1ef0a35b003f233eff3a",
+  "complete_tables": 36,
+  "partial_tables": 1,
+  "excluded_tables": 3,
+  "figure_source_comparisons": 17,
+  "comparison_counts": {
+    "Byte-identical": 14,
+    "Numeric-equivalent within absolute 1e-12": 2,
+    "Approved-shape subset matches cells": 1
+  },
+  "figure_builder_archive_entries": 5,
+  "unique_builder_hashes": 4,
+  "map_rows": 51,
+  "stage2_sha256": "f0dcf5243db1898c655420e566faaa8ea65c8df21b99c62bd95355f383699511"
+}

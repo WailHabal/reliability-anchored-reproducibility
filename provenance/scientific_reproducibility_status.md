@@ -1,0 +1,29 @@
+# Scientific reproducibility status — pre-release candidate
+
+## Recovered configurations and source snapshot
+
+The archived run configurations confirm initial R110 patience 12, R113 component-only patience 12 and component-bias initialisation from training component means with final weights not zeroed, R115 direct-primary objective (direct total weight 1.0, component supervision 0.05, derived total and consistency weights 0), E0 auxiliary regional loss weight 0.5, D-lite/E1 selection by validation RMSE + 0.3 × validation tail MAE, and corrected 08a/08cV2 patience 25. Output-spread and false-high metrics were diagnostic guardrails, not terms of the D-lite/E1 checkpoint objective. The recovered configurations are documentation of the available records, not a new training recipe. `source_snapshot_inventory.csv` hashes the unchanged candidate historical sources. It is not a scientific-release freeze.
+
+## R113 component-only provenance — source recovered
+
+Recovered `R113_B_components_only_fixed2_seed42.py` matches every field in the archived configuration and the archived rerun command. R112 differs only in its tag and module docstring. R114 is a separate experimental objective and is not substituted. The archived run used the earlier cohort, not the clean 361-visit cohort. Source paths have been replaced with placeholders only. No contemporaneous source hash or numerical reproduction has been established. Original aggregate results remain unchanged.
+
+## S6 provenance — unresolved
+
+The recovered Kelvin S6 source bundle is now included and contains the registry, export, validation, high-MASI probe, temporal probe and plotting code. Its runner uses the same 1,000-permutation setting for both probes; the Supplementary Material specifies 10,000 high-MASI and 1,000 temporal permutations. The available early temporal probe lacks the fold-training mean and median change comparators described in the Supplementary Material. The recovered RNG expressions use bootstrap seed + 17 and + 29, equivalent to the stated high-MASI and temporal seeds at the recorded default. Consequently the early bundle cannot be asserted to be the final corrected analysis source. Obtain the final analysis source and aggregate result files, including the high-MASI and temporal permutation outputs. Do not alter the reported results or silently update the early scripts to match the text.
+
+The recovered export validation report records 15/15 structurally valid exports. It verifies metadata prediction values against their corresponding NPZ arrays, not prediction equality with the original corrected-CV outputs. Export logs record prediction-mismatch warnings, including maximum absolute MASI differences of 1.24964 and 0.620414 in resumed registry indices 11 and 13 respectively. The mismatch check was changed from a stopping condition to a warning during execution. A later authorised checkpoint/transform/scalar audit is documented below; the final corrected analysis source and full embedding equivalence remain unresolved. This is a provenance and equivalence limitation, not evidence that the reported result is necessarily incorrect.
+
+## Synthetic execution
+
+The 30-fictional-patient/65-visit fixture contains artificial total and component values, disagreement fields, three views per visit, all severity bands in each split and repeated visits in all roles. The new execution harness ran two epochs of the historical 08cV2 training routine's A/B/C branches with a tiny feature-extractor test double, CPU PyTorch 2.10.0, reduced image size and no pretrained weights. It verifies data flow, checkpoint selection, validation/test prediction ordering, finite outputs and synthetic adjacent-pair calculations. The C branch in the tested CV runner is not the distinct R115 direct-primary scientific run; B testing is not verification of the original R113 run. At Stage 2 no full ConvNeXtV2 execution or original-data numerical equivalence had been demonstrated. The later Run A full-backbone synthetic test passed locally; see the Stage 3 update below. The optional full mode requires timm and the recorded scientific environment; it still uses random weights and synthetic data. Synthetic outputs are temporary and do not constitute study evidence.
+
+## Open release gates
+
+Recover final S6 sources; verify the recovered R113 source against restricted execution evidence where available; verify scientific-release identity and numerical equivalence under the frozen environment; retain the completed S6 scalar mismatch diagnostic and its limitations; complete paper-wide figure/table mappings and code ownership; verify pretrained asset licence and institutional IP approval; confirm institutional restricted archive/accession and final release metadata. This candidate is not authorised for final public release.
+
+## Stage 3 update (7 December 2026)
+
+Completed: full Run A synthetic execution; 198 historical-file hash checks; all 1,083 current image paths; 15-fold scalar inference investigation. FP32 S6-order predictions reproduce 1,918/1,918 archived scalar instances within 0.001 MASI, max absolute difference 0.000256538. BF16 CV-order comparison reproduces 1728/1,918 original CV instances. Precision is strongly supported as principal cause of prior discrepancies, not proof of historical exact equivalence. Independent checks support high-MASI 10,000-permutation results and training-only mean/median change comparators; learned temporal recheck incomplete. Final historical statistical source and named ownership remain open. No further GPU reruns required for the completed diagnostic.
+
+Stage 3 integrates candidate aggregate transcriptions and maps all 51 outputs. This is not the frozen scientific release, and no output-specific owner is inferred. Governance, source/owner confirmations and licensing remain release gates.

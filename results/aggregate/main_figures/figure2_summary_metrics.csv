@@ -1,0 +1,9 @@
+metric,value
+display_pearson_r_visit_averaged,0.5496095307423946
+primary_single_pipeline_pearson_r,0.447253
+attenuation_slope_predicted_on_observed,0.3131676770349856
+attenuation_intercept,6.314691508423174
+predicted_to_observed_sd_ratio,0.5698003027930929
+image_minus_carry_forward_mae,1.16
+image_minus_carry_forward_ci_low,0.8
+image_minus_carry_forward_ci_high,1.54

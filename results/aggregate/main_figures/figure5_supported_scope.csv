@@ -1,0 +1,4 @@
+supported_capability,evidence
+Cross-sectional MASI <=20 assistance,MAE 3.21 (95% CI 2.94-3.50); non-trivial patient-level OOF signal
+Competitive with the average study rater,Model MAE 3.49 vs held-out-rater average 4.17 against the same two-rater reference
+Clinician-supervised baseline documentation,Plausible for first encounter or cross-sectional use; not autonomous deployment

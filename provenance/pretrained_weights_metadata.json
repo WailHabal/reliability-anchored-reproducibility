@@ -1,0 +1,8 @@
+{
+  "model_identifier": "timm/convnextv2_base.fcmae",
+  "architecture": "convnextv2_base",
+  "pretraining_tag": "fcmae",
+  "weights_redistributed": false,
+  "public_notice": "Third-party licence to be verified; pretrained weights are not redistributed.",
+  "source_to_verify": "timm pretrained configuration used by timm 1.0.25"
+}

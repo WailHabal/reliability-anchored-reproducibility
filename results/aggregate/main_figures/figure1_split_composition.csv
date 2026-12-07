@@ -1,0 +1,4 @@
+split,n_patients,n_visits,low_visits,medium_visits,high_visits
+train,93,261,159,89,13
+val,20,61,44,13,4
+test,19,39,21,15,3

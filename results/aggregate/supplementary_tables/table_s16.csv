@@ -1,0 +1,5 @@
+Partition,Patients,Visits,MASI ≤10,MASI >10–20,MASI >20
+Train,93,261,159,89,13
+Tuning,20,61,44,13,4
+Test,19,39,21,15,3
+Total,132,361,224,117,20

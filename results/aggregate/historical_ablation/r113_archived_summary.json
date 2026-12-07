@@ -1,0 +1,17 @@
+{
+  "ablation": "B_components_only",
+  "seed": 42,
+  "severity_strategy": "none",
+  "best_epoch": 4,
+  "selection_rule": "min validation RMSE (A: direct total, B: derived total, C: derived total). Early stop on val RMSE.",
+  "val_best_rmse": 5.84818591081562,
+  "test_metrics_direct": null,
+  "test_metrics_derived": {
+    "mae": 3.9893926061116733,
+    "rmse": 5.443428424210768,
+    "pearson": 0.22199227903932992,
+    "pred_std": 0.0067517830619218695,
+    "pred_min": 10.00616455078125,
+    "pred_max": 10.019678115844727
+  }
+}

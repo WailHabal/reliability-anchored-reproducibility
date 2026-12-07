@@ -1,0 +1,10 @@
+Parameter,Value
+σ² visit,18.335
+σ² rater,11.037
+Two-way residual MS_e,14.581
+"σ² visit-specific disagreement, per rater (matched subset)",2.706
+"Variance of observed adjacent change, matched subset",3.212
+"True adjacent change variance, matched subset",1.408
+Panel size k,3
+Adjacent pairs / patients (matched / all),213 / 94 (229 / 98)
+Bootstrap resamples / seed,"2,000 / 20260724"

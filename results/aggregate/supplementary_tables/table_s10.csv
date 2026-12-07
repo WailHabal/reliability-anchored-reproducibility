@@ -1,0 +1,5 @@
+Region,Weight,"ICC(A,3)","ICC(C,3)",Least reliable component in region
+Right malar,0.3,0.713,0.787,Area (0.649)
+Left malar,0.3,0.644,0.742,Homogeneity (0.585)
+Forehead,0.3,0.475,0.677,Homogeneity (0.433)
+Chin,0.1,0.411,0.500,Homogeneity (0.351)

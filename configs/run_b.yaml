@@ -1,0 +1,26 @@
+source_script_status: Recovered R113 matches archived configuration and rerun command;
+  contemporaneous source checksum and numerical equivalence unavailable.
+run_tag: R113_B_components_only_fixed2_seed42
+seed: 42
+ablation: B_components_only
+severity_strategy: none
+backbone: convnextv2_base.fcmae
+image_size: 320
+batch_size: 16
+max_epochs: 250
+lr_head: 0.001
+lr_backbone: 5.0e-05
+weight_decay: 0.0001
+huber_beta: 1.0
+earlystop_patience: 12
+min_delta_rmse: 0.0001
+sev_cut_low: 10.0
+sev_cut_high: 20.0
+head_init: component bias = train component means; final weights NOT zeroed
+loss_weights:
+  B_comp_sup_w: 1.0
+  B_derived_total_w: 1.0
+  C_direct_total_w: 1.0
+  C_derived_total_w: 1.0
+  C_comp_sup_w: 0.3
+  C_consistency_w: 0.05

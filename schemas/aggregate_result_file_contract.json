@@ -1,0 +1,24 @@
+{
+  "description": "Public aggregate result files must not contain rows corresponding to individual real participants, visits, images, longitudinal pairs, or rater observations.",
+  "allowed_row_units": [
+    "model",
+    "configuration",
+    "split",
+    "fold",
+    "repeat",
+    "severity_group",
+    "summary_metric",
+    "figure_panel",
+    "table_row_category"
+  ],
+  "forbidden_row_units": [
+    "participant",
+    "patient",
+    "visit",
+    "image",
+    "longitudinal_pair",
+    "rater_observation",
+    "individual_prediction"
+  ],
+  "synthetic_fixture_exception": "examples/synthetic may contain artificial fictional records labelled synthetic."
+}

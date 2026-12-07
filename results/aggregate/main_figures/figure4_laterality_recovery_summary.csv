@@ -1,0 +1,3 @@
+model,n_nonzero_asymmetry_test_visits,pearson_r,sign_agreement_pct,true_asymmetry_sd,predicted_asymmetry_sd
+E0,16,-0.1469269824379706,25.0,1.5336231768714914,0.142290858767817
+E1,16,0.0726329312449928,56.25,1.5336231768714914,0.022105166699942

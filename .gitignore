@@ -1,0 +1,28 @@
+# Local development artefacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+.env.*
+*.log
+*.out
+*.err
+.ipynb_checkpoints/
+# Restricted model and array exports
+*.pt
+*.pth
+*.npz
+*.npy
+# Local data/output directories
+/data/
+/output/
+/outputs/
+/restricted/
+# Real image files are excluded; only synthetic fixture images are permitted.
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+!examples/synthetic/images/**/*.jpg

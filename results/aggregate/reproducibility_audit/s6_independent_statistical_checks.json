@@ -1,0 +1,195 @@
+{
+  "purpose": "Independent verification; not original execution provenance",
+  "archive_sha256": "7e6edaff2044d005123358561ddf3f72c24aac5a0f28bfe62c54b124ce8e38a5",
+  "stage2_zip_sha256": "f0dcf5243db1898c655420e566faaa8ea65c8df21b99c62bd95355f383699511",
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit_learn": "1.8.0"
+  },
+  "per_repeat_counts": {
+    "exports_total": 15,
+    "test_visits": 361,
+    "test_patients": 132,
+    "medium_visits": 117,
+    "high_visits": 20,
+    "eligible_high_probe_patients": 62,
+    "adjacent_pairs": 213,
+    "adjacent_patients": 94
+  },
+  "baseline_bootstrap_n": 2000,
+  "baseline_bootstrap_seed": 20260724,
+  "high_permutation_seed": 20260741,
+  "high_permutation_note": "Independent rank-sum AUROC with tolerance 1e-14 for ties; same RNG iteration by method and repeat; 1000 and 10000 tested independently.",
+  "high_results": {
+    "backbone_fused": {
+      "auroc": 0.5163817663817664,
+      "auprc": 0.18481923408054723,
+      "patient_auc": 0.5570436507936508,
+      "permutation_p_1000": 0.16083916083916083,
+      "permutation_p_10000": 0.1366863313668633
+    },
+    "penultimate": {
+      "auroc": 0.5052706552706553,
+      "auprc": 0.16272868960802267,
+      "patient_auc": 0.5798611111111112,
+      "permutation_p_1000": 0.06493506493506493,
+      "permutation_p_10000": 0.060193980601939805
+    },
+    "scalar_output": {
+      "auroc": 0.5821937321937322,
+      "auprc": 0.18749993227771675,
+      "patient_auc": 0.6170634920634921,
+      "permutation_p_1000": 0.008991008991008992,
+      "permutation_p_10000": 0.011498850114988501
+    }
+  },
+  "baseline_results": {
+    "scalar": {
+      "mae": {
+        "point": 1.8543357996873453,
+        "ci": [
+          1.6300026044462916,
+          2.1013154971883727
+        ]
+      },
+      "pearson": {
+        "point": 0.004540953198538005,
+        "ci": [
+          -0.05952778957466485,
+          0.07256498010129729
+        ]
+      },
+      "delta_mae": {
+        "point": 0.34917148043851903,
+        "ci": [
+          0.23389587802137657,
+          0.46968714795172334
+        ]
+      }
+    },
+    "no_change": {
+      "mae": {
+        "point": 1.505164319248826,
+        "ci": [
+          1.2916420899032701,
+          1.7507793372731106
+        ]
+      },
+      "pearson": {
+        "point": null,
+        "ci": null
+      },
+      "delta_mae": {
+        "point": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "train_mean": {
+      "mae": {
+        "point": 1.287825537448076,
+        "ci": [
+          1.1204160094980007,
+          1.4854580636746255
+        ]
+      },
+      "pearson": {
+        "point": -0.040336476567715294,
+        "ci": [
+          -0.11207278198035854,
+          0.03502002803904848
+        ]
+      },
+      "delta_mae": {
+        "point": -0.21733878180075014,
+        "ci": [
+          -0.3532816413159128,
+          -0.09715908142059006
+        ]
+      }
+    },
+    "train_median": {
+      "mae": {
+        "point": 1.2539123630672926,
+        "ci": [
+          1.0677237616885407,
+          1.4660371438263222
+        ]
+      },
+      "pearson": {
+        "point": -0.03145143843596008,
+        "ci": [
+          -0.09308497902314529,
+          0.034301115098037634
+        ]
+      },
+      "delta_mae": {
+        "point": -0.2512519561815337,
+        "ci": [
+          -0.3464843755797472,
+          -0.16747204288219375
+        ]
+      }
+    },
+    "trainval_mean": {
+      "mae": {
+        "point": 1.2810196224722805,
+        "ci": [
+          1.1104763622715874,
+          1.4837863693288735
+        ]
+      },
+      "pearson": {
+        "point": -0.08031453283398508,
+        "ci": [
+          -0.16461469941236168,
+          0.0030458297396834173
+        ]
+      },
+      "delta_mae": {
+        "point": -0.22414469677654567,
+        "ci": [
+          -0.35611692630590397,
+          -0.10653970551206242
+        ]
+      }
+    },
+    "trainval_median": {
+      "mae": {
+        "point": 1.253260302556077,
+        "ci": [
+          1.064895788695283,
+          1.46875929589984
+        ]
+      },
+      "pearson": {
+        "point": -0.05867716532047588,
+        "ci": [
+          -0.1255919048736695,
+          0.01055585922317001
+        ]
+      },
+      "delta_mae": {
+        "point": -0.25190401669274914,
+        "ci": [
+          -0.34438365641241747,
+          -0.16992885652642944
+        ]
+      }
+    }
+  },
+  "temporal_learned_probe_recheck": "Not completed: combined diagnostic timed out after ridge conditioning warnings. No new learned temporal results claimed.",
+  "prior_full_backbone_attempt": {
+    "status": "BLOCKED",
+    "reason": "timm missing; install attempt failed; actual full runner exits with ModuleNotFoundError before model creation",
+    "torch": "2.10.0+cpu",
+    "torchvision": "0.25.0+cpu",
+    "cuda_available": false,
+    "note": "Earlier container attempt only; superseded for synthetic execution by the successful local Run A test."
+  }
+}

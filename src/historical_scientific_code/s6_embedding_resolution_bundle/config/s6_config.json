@@ -1,0 +1,23 @@
+{
+  "cv_root": "<RESTRICTED_CV_ROOT>",
+  "training_script": "training_reference/R08C_v2_corrected_patient_level_CV_RunA_clean361_HPC_NOARGS.py",
+  "output_root": "<RESTRICTED_S6_OUTPUT_ROOT>",
+  "image_root_override": "",
+  "deid_salt_file": "<RESTRICTED_SALT_FILE>",
+  "batch_size": 16,
+  "num_workers": 4,
+  "device": "cuda",
+  "high_masi_threshold": 20.0,
+  "medium_lower_exclusive": 10.0,
+  "temporal_upper_inclusive": 20.0,
+  "bootstrap_n": 2000,
+  "bootstrap_seed": 20260724,
+  "permutation_n": 1000,
+  "probe_c": 1.0,
+  "ridge_alpha_grid": [
+    0.1,
+    1.0,
+    10.0,
+    100.0
+  ]
+}

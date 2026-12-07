@@ -1,0 +1,9 @@
+Quantity,Population/estimand,Estimate,95% CI,Denominator / interpretation
+"Cross-sectional ICC(A,3)",Whole cohort,0.682,0.638–0.721,361 visits
+"Cross-sectional ICC(C,3)",Whole cohort,0.790,0.756–0.821,361 visits
+"Cross-sectional ICC(A,3)",MASI ≤20 main estimand,0.642,0.565–0.703,341 visits / 126 patients
+Adjacent-change reliability R_D,Whole cohort sensitivity,0.542,0.339–0.669,229 pairs / 98 patients
+Adjacent-change reliability R_D,MASI ≤20 matched estimand,0.438,0.244–0.566,213 pairs / 94 patients
+MDC₉₅,Whole cohort sensitivity,2.78,2.41–3.15,Fixed three-rater panel
+MDC₉₅,MASI ≤20 matched estimand,2.63,2.28–2.99,Fixed three-rater panel
+Median |adjacent change|,MASI ≤20 matched estimand,1.10,—,84.0% below MDC₉₅

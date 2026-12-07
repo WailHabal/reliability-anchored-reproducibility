@@ -1,0 +1,6 @@
+Comparison against the same two-rater reference,MAE,95% CI,Note
+Average held-out study rater,4.166,3.697 to 4.666,Independent human benchmark
+"Image model, primary single-pipeline estimand",3.490,3.237 to 3.780,Matched to manuscript estimand
+"Difference, model minus rater",−0.676,−1.113 to −0.249,Favours the model
+"Image model, repeat-averaged (secondary)",3.185,2.922 to 3.462,Model-favouring; ensemble-like
+Rater vs three-rater mean including self,2.777,—,Circular; not used

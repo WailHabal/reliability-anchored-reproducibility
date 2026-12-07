@@ -1,0 +1,43 @@
+run_tag: R201_E_region_guided_masi_structured_seed42
+model_name: E_region_guided_masi_structured
+seed: 42
+backbone: convnextv2_base.fcmae
+pretrained: true
+image_size: 320
+batch_size: 16
+max_epochs: 250
+lr_head: 0.001
+lr_backbone: 5.0e-05
+weight_decay: 0.0001
+huber_beta: 1.0
+total_loss_w: 1.0
+region_loss_w: 0.5
+earlystop_patience: 12
+min_delta_rmse: 0.0001
+min_views: 3
+source_script: R201_E_region_guided_masi_structured_seed42.py
+roi_method: fixed_fractional_xyxy
+roi_boxes:
+  forehead_front:
+  - 0.12
+  - 0.02
+  - 0.88
+  - 0.3
+  right_malar_right:
+  - 0.12
+  - 0.23
+  - 0.88
+  - 0.76
+  left_malar_left:
+  - 0.12
+  - 0.23
+  - 0.88
+  - 0.76
+  chin_front:
+  - 0.3
+  - 0.66
+  - 0.7
+  - 0.94
+regional_head_design: four region-specific contributions
+checkpoint_rule: min validation RMSE of summed regional MASI
+lambda_region: 0.5

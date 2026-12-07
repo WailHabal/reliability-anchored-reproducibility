@@ -1,0 +1,17 @@
+Operating system: Rocky Linux 8.10
+Python: 3.10.5
+PyTorch: 2.4.0+cu124
+torchvision: 0.19.0+cu124
+timm: 1.0.25
+NumPy: 1.26.3
+pandas: 2.2.2
+scikit-learn: 1.5.1
+SciPy: 1.14.1
+Pillow: 10.2.0
+Matplotlib: 3.9.2
+CUDA: 12.4
+cuDNN: 90100
+Hardware context: NVIDIA H100/A100 GPU environment; captured final job used H100 80GB HBM3
+ConvNeXtV2 identifier: timm/convnextv2_base.fcmae / script-equivalent identifier
+
+Usernames, local paths and job IDs are excluded from the public record.

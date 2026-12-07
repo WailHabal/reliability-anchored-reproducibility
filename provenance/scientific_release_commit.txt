@@ -1,0 +1,1 @@
+PENDING: freeze exact scientific release identifier/hash from restricted archive before v1.0.0.

@@ -1,0 +1,7 @@
+# Recovered S6 Kelvin snapshot — earlier implementation
+
+This is the recovered export, validation, probe and plotting code, not the verified final supplementary analysis. The eight analysis scripts, utility test and dependency file are retained unchanged. Configuration path values and training-reference paths/comments have been sanitised. Configure authorised inputs before execution; resolve the training script path relative to this bundle directory or replace it with an absolute authorised path. Do not run historical patch wrappers on this snapshot without checking their prior modifications.
+
+The recovered shared permutation count is 1,000. The manuscript reports 10,000 high-MASI and 1,000 temporal permutations, and fold-training mean/median change comparators absent in this snapshot. The high-MASI RNG uses bootstrap seed + 17 (20260741), and the temporal RNG uses bootstrap seed + 29 (20260753); numerical seeds therefore match the stated defaults even though literal seed numbers are absent in search output. The exact final permutation design and results are not verified.
+
+Exports include restricted participant-derived embeddings, metadata and identifier linkage outputs; analysis outputs include restricted held-out rows. Do not upload these outputs to a public repository. No raw data, logs, trained weights, arrays, salts or mapping files are distributed. The original archived export validation is structural, not proof of original CV scalar prediction identity.

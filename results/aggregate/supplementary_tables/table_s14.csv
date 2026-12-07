@@ -1,0 +1,8 @@
+Quantity,Value
+Observed within-patient variance,4.746
+Observed between-patient variance,17.072
+Observed within-patient share (as currently drawn),21.8%
+Visit-specific measurement variance in the three-rater mean,0.902
+Error-corrected within-patient variance,3.844
+Error-corrected within-patient share,18.4%
+Predicted within-patient share,9.0%

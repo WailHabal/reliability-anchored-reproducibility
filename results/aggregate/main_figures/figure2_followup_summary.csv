@@ -1,0 +1,5 @@
+comparator,mae,ci_low,ci_high,role,n_followup_visits,n_patients
+Image model,2.81,2.51,3.13,image-only follow-up estimate,223,95
+Prior observed MASI (carry-forward),1.65,1.41,1.91,clinically available only after a prior MASI score,223,95
+Patient mean (leave-one-out oracle),1.88,1.57,2.22,oracle contextual comparator; uses other observed scores,223,95
+First observed MASI,2.8,2.24,3.38,baseline-score comparator,223,95

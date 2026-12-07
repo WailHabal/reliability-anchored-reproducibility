@@ -1,0 +1,5 @@
+Coefficient,Population,Estimate,95% CI (patients),Rater-composition range
+"ICC(A,3)",Whole cohort,0.682,0.638 to 0.721,0.585 to 0.830
+"ICC(C,3)",Whole cohort,0.790,0.756 to 0.821,0.749 to 0.877
+"ICC(A,3)",MASI ≤20 estimand,0.642,0.565 to 0.703,0.426 to 0.741
+"ICC(A,1)",Whole cohort,0.417,—,—

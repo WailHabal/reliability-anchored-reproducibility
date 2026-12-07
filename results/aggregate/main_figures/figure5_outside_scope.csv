@@ -1,0 +1,5 @@
+unsupported_capability,evidence
+Follow-up monitoring,Standalone image MAE 2.81 vs prior-score carry-forward 1.65
+High-MASI quantitative estimation,Highest validation-selected prediction 13.44; observed high-MASI mean 23.79
+Regional or lateral scoring,Malar outputs compressed; laterality weakly encoded in the reference labels
+Autonomous clinical deployment,No external/prospective validation or decision-impact evidence

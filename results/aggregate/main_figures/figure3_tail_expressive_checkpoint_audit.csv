@@ -1,0 +1,4 @@
+model,checkpoint,validation_prediction_max,true_high_masi_predicted_above_18,false_high_predictions_above_18
+D-lite,best-tail-MAE (epoch 8),19.13,0/4,7
+D-lite,last (epoch 23),19.88,0/4,4
+E1,last (epoch 32),23.16,0/4,18

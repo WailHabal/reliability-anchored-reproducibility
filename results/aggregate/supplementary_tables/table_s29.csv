@@ -1,0 +1,6 @@
+Analysis,Model / representation,AUROC (95% CI),AUPRC (95% CI),Sensitivity / specificity,Denominator,Patient-level AUROC / permutation P,Interpretation
+Risk head,D-lite,0.731 (0.526–0.950),0.187 (0.086–0.333),0.333 / 0.806,3 high / 36 non-high; 19 patients,—,Exploratory; tuning-selected F2 threshold
+Risk head,E1,0.426 (0.104–0.658),0.085 (0.026–0.261),0.667 / 0.444,3 / 36; 19 patients,—,Exploratory; tuning-selected F2 threshold
+Frozen representation,Fused backbone,0.516 (0.403–0.637),0.185 (0.094–0.348),—,20 high / 117 medium; 62 patients,0.557 / P=0.137,No robust linear high-MASI separability
+Frozen representation,Penultimate layer,0.505 (0.379–0.644),0.163 (0.091–0.310),—,20 / 117; 62 patients,0.580 / P=0.060,No robust linear high-MASI separability
+Scalar comparator,Original scalar output,0.582 (0.450–0.705),0.187 (0.108–0.328),—,20 / 117; 62 patients,0.617 / P=0.011,Weak secondary patient ranking; visit-level estimate imprecise

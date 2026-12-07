@@ -1,0 +1,11 @@
+Quantity,Result
+Analytic visits,361
+Visits linked to exactly three rater records,361 (100%)
+Rater–visit observations,"1,083"
+Patients represented,132 of 132
+Patients with ≥2 visits,98
+"Adjacent pairs, whole cohort",229
+Rater panels,3 panels of 3 raters
+Panel assignment,Fixed within patient; panels disjoint across patients
+Reconstruction check,Consensus mean and SD reproduced exactly for all 361 visits
+Out-of-range component entries truncated,"10 of 12,996 (0.08%)"

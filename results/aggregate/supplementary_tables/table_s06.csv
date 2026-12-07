@@ -1,0 +1,8 @@
+Quantity,Estimate,95% CI
+"Adjacent pairs, both visits MASI ≤20 (patients)",213 (94),—
+Variance of observed three-rater mean change,3.212,—
+"Measurement variance in that change, 2σ²_ε/k",1.804,—
+True change variance,1.408,—
+True change standard deviation,1.187,—
+Adjacent-change reliability R_D,0.438,0.244 to 0.566
+"Ceiling on r(predicted change, observed change)",0.662,0.494 to 0.752

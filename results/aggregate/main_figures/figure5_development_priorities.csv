@@ -1,0 +1,7 @@
+priority_number,development_priority,purpose
+1,Paired-image / longitudinal objective,Train explicitly on within-patient differences rather than independent visits
+2,Treatment-response recruitment,"Enrol patients expected to show substantial, clinically relevant change"
+3,Anchor-based rater calibration,Use common anchor cases to reduce panel-level scoring differences
+4,High-MASI enrichment,Increase the absolute number of upper-range training and evaluation cases
+5,Embedding-resolution audit,Test high-MASI separability and within-patient temporal responsiveness
+6,External prospective validation,"Assess transportability, calibration and clinical decision impact"

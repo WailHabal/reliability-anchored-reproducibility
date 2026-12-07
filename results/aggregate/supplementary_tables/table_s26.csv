@@ -1,0 +1,13 @@
+Analysis,Comparator / method,Denominator,MAE (95% CI),Pearson r (95% CI),MAE difference vs no change (95% CI),Role / interpretation
+Follow-up score,"Image model, repeat-averaged",223 visits / 95 patients,2.81 (2.51–3.13),—,—,Model-favouring image-only follow-up estimate
+Follow-up score,Prior observed MASI (carry-forward),223 / 95,1.65 (1.41–1.91),—,—,Clinically available after a prior MASI score
+Follow-up score,"Patient mean, leave-one-out oracle",223 / 95,1.88 (1.57–2.22),—,—,Contextual oracle using other observed scores
+Follow-up score,First observed MASI,223 / 95,2.80 (2.24–3.38),—,—,Baseline-score comparator
+Adjacent change,Scalar-output difference,213 pairs / 94 patients,1.85 (1.63–2.10),0.005 (−0.060 to 0.073),+0.349 (+0.234 to +0.470),No recoverable visit-specific change
+Adjacent change,Fused-backbone cross-sectional direction,213 / 94,1.99 (1.77–2.24),−0.011 (−0.082 to 0.059),+0.488 (+0.331 to +0.657),Cross-sectional embedding direction did not transfer
+Adjacent change,Penultimate cross-sectional direction,213 / 94,1.88 (1.65–2.13),−0.014 (−0.090 to 0.054),+0.373 (+0.248 to +0.508),Cross-sectional embedding direction did not transfer
+Adjacent change,Fused-backbone temporal probe,213 / 94,1.52 (1.35–1.71),0.043 (−0.041 to 0.128),+0.015 (−0.144 to +0.162),No improvement over no change
+Adjacent change,Penultimate temporal probe,213 / 94,1.44 (1.27–1.63),0.027 (−0.040 to 0.085),−0.069 (−0.226 to +0.078),Numerical MAE gain not established
+Adjacent change,No-change prediction,213 / 94,1.51 (1.29–1.75),—,Reference,Zero-change comparator
+Adjacent change,Fold-training mean change,213 / 94,1.29 (1.12–1.49),−0.040 (−0.112 to 0.035),−0.217 (−0.353 to −0.097),Outperformed embedding probes; cohort trend only
+Adjacent change,Fold-training median change,213 / 94,1.25 (1.07–1.47),−0.031 (−0.093 to 0.034),−0.251 (−0.346 to −0.167),Outperformed embedding probes; cohort trend only

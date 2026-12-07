@@ -1,0 +1,11 @@
+Configuration,Design family,Pred. SD,Pred./obs. SD,Pred. min,Pred. max,"Mean pred., high-MASI","Mean observed, high-MASI"
+Run A (Phase 1),plain baseline,2.32,0.41,4.43,11.93,11.82,23.79
+Run A (08a),plain baseline,2.00,0.35,5.10,11.63,11.56,23.79
+E0,region-guided,0.98,0.17,8.44,11.98,11.07,23.79
+D-lite,tail-aware,0.15,0.03,11.00,11.56,11.38,23.79
+E1,tail-aware,0.17,0.03,10.63,11.64,11.02,23.79
+D1 oversample,DIR,0.06,0.01,10.13,10.31,10.31,23.79
+D2 strong weight,DIR,0.67,0.12,9.81,11.81,10.94,23.79
+D3 balanced-MSE,DIR,0.65,0.11,9.06,11.13,9.54,23.79
+D4 focal-R,DIR,0.55,0.10,8.13,11.88,8.81,23.79
+D5 LDS,DIR,1.21,0.21,8.81,13.44,10.90,23.79

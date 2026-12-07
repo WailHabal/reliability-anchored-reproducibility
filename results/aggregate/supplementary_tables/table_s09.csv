@@ -1,0 +1,5 @@
+Population,"ICC(A,3)",Ceiling,Observed r,Percent of ceiling,Disattenuated r
+MASI ≤20 estimand,0.642,0.801,0.45,56%,0.558
+Whole cohort,0.682,0.826,0.45,54%,0.545
+MASI ≤10 band,0.420,0.648,0.30,46%,0.463
+MASI 10–20 band,0.038,0.194,0.20,unstable,not interpretable

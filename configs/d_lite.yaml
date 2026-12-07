@@ -1,0 +1,92 @@
+run:
+  run_tag: R202_D_lite_global_tailaware_seed42
+  seed: 42
+data:
+  group_col: patient_group_id
+  total_col: MASI_total_mean
+  std_col: MASI_total_std
+  min_views: 3
+  high_masi_threshold: 20.0
+  ceiling_prediction_threshold: 18.0
+  strict_canonical_split: true
+  canonical_expected_counts:
+    train:
+      patients: 93
+      visits: 261
+      masi_gt20_visits: 13
+    val:
+      patients: 20
+      visits: 61
+      masi_gt20_visits: 4
+    test:
+      patients: 19
+      visits: 39
+      masi_gt20_visits: 3
+model:
+  architecture: global_three_view_late_fusion_with_high20_risk_head
+  backbone: convnextv2_base.fcmae
+  pretrained: true
+  image_size: 320
+  dropout: 0.2
+sampler:
+  type: patient_level_severity_balanced
+  bin_probabilities:
+    low: 0.3333333
+    medium: 0.3333333
+    high: 0.3333333
+  epoch_length: null
+loss:
+  regression: weighted_huber
+  huber_beta: 1.0
+  severity_weights:
+    low: 1.0
+    medium: 1.5
+    high: 3.0
+  reliability_s0: 4.0
+  reliability_clip:
+  - 0.5
+  - 1.5
+  final_weight_clip:
+  - 0.5
+  - 6.0
+  risk_loss: BCEWithLogitsLoss
+  high20_pos_weight: 5.0
+  lambda_risk: 0.3
+checkpointing:
+  primary_score: val_rmse + 0.3 * val_tail_mae
+  tail_definition: MASI > 15 or upper-quartile validation MASI, whichever gives larger
+    evaluable subset
+  lambda_tail: 0.3
+  selected_for_test: best_composite
+  save:
+  - best_rmse
+  - best_tail_mae
+  - best_composite
+  - best_high_recall
+  - last
+  guardrails_to_report:
+  - val_pred_max
+  - val_pred_std
+  - val_reg_gt18_sensitivity_high20
+  - val_reg_gt18_false_high_count
+training:
+  batch_size: 16
+  max_epochs: 250
+  optimizer: AdamW
+  lr_backbone: 5.0e-05
+  lr_heads: 0.001
+  weight_decay: 0.0001
+  grad_clip: 1.0
+  earlystop_patience_composite: 20
+  min_delta_score: 0.0001
+  num_workers: 4
+  amp: true
+  use_hflip: false
+success_criteria:
+  d_lite_regression_ceiling_pass:
+  - validation prediction max > 18
+  - at least one true validation MASI > 20 case predicted > 18
+  - validation prediction spread not collapsed relative to E0 and Run A references
+  global_rmse_improvement_alone_is_success: false
+  test_set_role: locked holdout confirmation only
+source_script: training_script_R202_D_lite_global_tailaware_seed42.py

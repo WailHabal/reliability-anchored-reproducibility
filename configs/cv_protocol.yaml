@@ -1,0 +1,13 @@
+name: corrected_08cV2_patient_level_cross_validation
+n_folds: 5
+n_repeats: 3
+grouping_unit: patient_group_id
+roles: [training, internal_tuning, outer_heldout_test]
+training_range: full_range_including_MASI_above_20
+primary_evaluation_range: MASI <= 20
+base_split_seed: 4200
+model_seed: 42
+no_test_set_tuning: true
+primary_estimand: mean_single_pipeline_performance_across_complete_repeats
+secondary_estimand: repeat_averaged_predictions_for_visualisation_and_predefined_summaries
+public_note: Public repository excludes split/fold assignments and OOF prediction rows.

@@ -1,0 +1,26 @@
+{
+  "stage": 2,
+  "python_files_parsed": 46,
+  "recovered_source_files_and_configs": 16,
+  "r113_archived_config_match": "PASS: all fields and rerun command",
+  "r112_r113_tag_only_comparison": "PASS",
+  "r113_reversed_path_ast": "PASS",
+  "r09_reversed_path_ast": "PASS: both scripts",
+  "s6_training_reference_normalised_ast": "PASS: matches existing historical R08C",
+  "s6_utility_test": "PASS",
+  "public_fixture_tests": "2 passed",
+  "public_smoke_test": "PASS: constant-predictor correlation/calibration undefined as expected",
+  "privacy_pattern_scan": "PASS; known source references permitted, salt config must remain placeholder",
+  "privacy_negative_control": "PASS",
+  "preexisting_historical_sources": "byte-identical",
+  "preexisting_aggregate_numeric_outputs": "byte-identical",
+  "r113_archived_summary": "all archived fields retained except checkpoint path",
+  "not_tested": [
+    "full ConvNeXtV2 execution",
+    "restricted-data numerical equivalence",
+    "final corrected S6 statistics",
+    "S6 original CV scalar prediction identity",
+    "R09 restricted execution"
+  ],
+  "status": "pre-release candidate; not final"
+}

@@ -1,0 +1,19 @@
+name: corrected_08d_S6_embedding_resolution_audit
+fold_exports: 15
+raw_embeddings_public: false
+feature_spaces:
+  fused_backbone: 1024
+  penultimate: 512
+  scalar_output: 1
+high_masi_probe:
+  representation_standardisation: fold_specific_StandardScaler
+  classifier: L2_logistic_regression
+  train_roles: [training, internal_tuning]
+  test_role: outer_heldout_test
+  classes: medium_vs_high_MASI
+temporal_probe:
+  adjacent_pair_population: both_visits_MASI <= 20
+  pair_count: 213
+  patient_count: 94
+  fitting_roles: training_and_tuning_only
+public_note: Full high-dimensional embeddings remain restricted.

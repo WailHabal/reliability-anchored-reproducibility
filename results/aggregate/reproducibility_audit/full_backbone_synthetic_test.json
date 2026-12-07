@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "synthetic_only": true,
+  "backbone_mode": "full",
+  "device": "cuda",
+  "torch_version": "2.6.0+cu124",
+  "tests": [
+    {
+      "arm": "A",
+      "epochs": 2,
+      "checkpoint_selected": true,
+      "test_rows_aligned": true,
+      "test_adjacent_pairs": 5,
+      "finite_change_metrics": true
+    }
+  ],
+  "execution_script_sha256": "8b41864cdb1f3e527ea5294f45438bf11d80e52908517960dfb9024361f312f3",
+  "evidence": "Extracted from saved execution output; synthetic Run A only; historical environment not reproduced."
+}

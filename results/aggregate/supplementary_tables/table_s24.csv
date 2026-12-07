@@ -1,0 +1,9 @@
+Comparison,MAE,95% CI,Comment
+"Image model, primary single-pipeline estimand",3.49,3.24–3.78,Same two-rater reference
+"Average held-out study rater, unadjusted",4.17,3.70–4.67,Absolute-agreement benchmark
+"Paired difference, model minus unadjusted rater",−0.68,−1.11 to −0.25,Favours model
+"Average held-out rater, global offset-adjusted",3.28,2.85–3.63,Offset re-estimated within each bootstrap sample
+"Paired difference, global offset-adjusted",+0.21,−0.11 to +0.64,No clear advantage; model lower error than 2/9 raters
+"Average held-out rater, cross-fitted offset-adjusted",3.36,2.99–3.75,Offsets estimated from training+tuning and applied to held-out visits
+"Paired difference, cross-fitted offset-adjusted",+0.13,−0.23 to +0.49,No clear advantage; model lower error than 2/9 raters
+"Image model, repeat-averaged sensitivity",3.19,2.92–3.46,Model-favouring; ensemble-like

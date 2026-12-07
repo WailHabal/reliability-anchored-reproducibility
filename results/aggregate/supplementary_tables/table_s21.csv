@@ -1,0 +1,5 @@
+Repeat,Visits,Patients,MAE,RMSE,Pearson r,Bias,Calibration slope,Attenuation slope,Prediction SD
+1,341,126,3.328,4.101,0.481,+1.083,0.602,0.385,3.395
+2,341,126,3.077,3.897,0.463,-0.614,0.705,0.304,2.791
+3,341,126,3.232,4.015,0.398,+0.053,0.631,0.251,2.678
+Mean across repeats,341,126,3.212,4.004,0.447,+0.174,0.646,0.313,—

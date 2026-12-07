@@ -1,0 +1,9 @@
+Model,Split,Region,n,Front/support drop,Side drop,Median |difference|,Median relative |difference|,Pearson r,Spearman ρ
+D-lite,Tuning,LM,61,0.041,0.098,0.033,2.000,0.832,0.579
+D-lite,Tuning,RM,61,0.043,0.074,0.035,1.885,0.815,0.760
+D-lite,Test,LM,39,-0.002,0.007,0.033,2.000,0.006,0.600
+D-lite,Test,RM,39,0.000,0.006,0.031,1.637,0.001,0.597
+E1,Tuning,LM,61,1.124,1.111,0.015,0.014,0.787,0.831
+E1,Tuning,RM,61,0.894,0.890,0.010,0.011,0.670,0.700
+E1,Test,LM,39,1.114,1.103,0.011,0.010,0.586,0.566
+E1,Test,RM,39,0.891,0.882,0.006,0.008,0.635,0.562

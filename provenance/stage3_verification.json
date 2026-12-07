@@ -1,0 +1,26 @@
+{
+  "status": "REVIEW_CANDIDATE_NOT_APPROVED",
+  "historical_source_python_unchanged": true,
+  "prior_result_aggregates_unchanged": true,
+  "configuration_and_synthetic_fixture_unchanged": true,
+  "python_syntax_files_passed": 46,
+  "pytest": "2 passed",
+  "synthetic_mean_predictor_smoke_test": "PASS; constant-predictor correlation and calibration undefined as expected",
+  "automated_public_privacy_audit": "PASS; not governance approval",
+  "publication_map_rows": 51,
+  "candidate_aggregate_links": 48,
+  "supplementary_tables": {
+    "complete_transcriptions": 36,
+    "partial_transcription": 1,
+    "excluded": 3
+  },
+  "all_fold_json_csv_records_reconciled": 360,
+  "source_archive_integrity": "PASS",
+  "outstanding": [
+    "Named code authors/executors and final source/configuration provenance",
+    "Final historical S6 statistical source and learned temporal recheck",
+    "Institutional archive/accession and approved data availability",
+    "IP, software and pretrained-asset licences; creator metadata",
+    "Scientific and public freeze and final review"
+  ]
+}

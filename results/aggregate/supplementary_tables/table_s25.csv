@@ -1,0 +1,5 @@
+Quantity,Estimate,95% CI
+Between-patient slope,0.337,0.235–0.452
+Within-patient slope,0.069,0.026–0.116
+Within/between slope ratio,0.204,0.074–0.379
+Between-minus-within slope,0.268,0.155–0.397

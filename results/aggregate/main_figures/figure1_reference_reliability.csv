@@ -1,0 +1,3 @@
+quantity,estimate,ci_low,ci_high,population
+"Cross-sectional ICC(A,3)",0.642,0.565,0.703,"MASI <=20, 341 visits / 126 patients"
+Adjacent-change reliability R_D,0.4382752063696659,0.24363814983598,0.5656798586215577,"Both visits MASI <=20, 213 pairs / 94 patients"

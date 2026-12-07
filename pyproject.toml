@@ -1,0 +1,17 @@
+[project]
+name = "reliability-anchored-masi"
+version = "1.0.0rc0"
+description = "Public code and aggregate-result candidate for reliability-anchored MASI analysis."
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "pandas",
+    "pillow",
+    "scikit-learn",
+    "scipy",
+    "matplotlib",
+    "pyyaml"
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

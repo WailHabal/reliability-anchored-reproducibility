@@ -1,0 +1,21 @@
+section,quantity,value,unit,note
+cohort,final_unique_patients,132,patients,patient_group_id counted in final checkpoint_1_clean_361 split files
+cohort,final_eligible_visits,361,visits,visit_id counted in final checkpoint_1_clean_361 split files
+demographics,age_at_first_eligible_visit,not recoverable,,No explicit genuine age field found in final analytic cohort or linkable source tables; n_images/image fields excluded.
+demographics,sex,not recoverable,,No explicit sex/gender field found in final analytic cohort or linkable source tables.
+demographics,Fitzpatrick III/IV separate counts,not recoverable,,No explicit phototype field detected; no image-based inference performed.
+treatment,structured treatment information,not recoverable,,No structured linkable treatment field detected; no free-text inference performed.
+visit_dates,earliest_eligible_visit_date,2020-11-18,date,Aggregate date range only.
+visit_dates,latest_eligible_visit_date,2025-07-03,date,Aggregate date range only.
+followup,patients_with_repeated_eligible_dated_visits,98,patients,Descriptive only.
+followup,first_to_last_eligible_visit_span,"median 62.5 [28.0-119.0], range 7-835",days,Patient-level span summarised as aggregate only.
+images,total_expected_images,1083,files,361 frontal + 361 left + 361 right
+images,frontal_expected_found_readable,361/361/361,expected/found/readable files,No missing or unreadable frontal files.
+images,left_expected_found_readable,361/361/361,expected/found/readable files,No missing or unreadable left files.
+images,right_expected_found_readable,361/361/361,expected/found/readable files,No missing or unreadable right files.
+images,decoded_format,JPEG,,All final analytic images decoded as JPEG.
+images,decoded_dimensions,3448 x 4600,pixels,Archived analytic JPEG dimensions; collaborator-reported native dimensions were 3456 x 5184.
+images,decoded_colour_mode,RGB,,Consistent with 8-bit/channel mode from decoder mode.
+images,EXIF/software/export-version metadata,not retained/not recoverable,,No EXIF/software/export-version fields detected in archived analytic files.
+images,image_stream_terms,棕色斑; 正面; 左侧; 右侧,manifest/filename terms,棕色斑 corresponds to the brown-spots/brown stream; view terms correspond to frontal/left/right.
+participant_flow,upstream denominator/exclusion hierarchy,not recoverable,,No upstream source manifest/audit table was detected by R09; only final cohort count is recoverable.

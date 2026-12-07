@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "synthetic_only": true,
+  "backbone_mode": "tiny",
+  "device": "cpu",
+  "torch_version": "2.10.0+cpu",
+  "tests": [
+    {
+      "arm": "A",
+      "epochs": 2,
+      "checkpoint_selected": true,
+      "test_rows_aligned": true,
+      "test_adjacent_pairs": 5,
+      "finite_change_metrics": true
+    },
+    {
+      "arm": "B",
+      "epochs": 2,
+      "checkpoint_selected": true,
+      "test_rows_aligned": true,
+      "test_adjacent_pairs": 5,
+      "finite_change_metrics": true
+    },
+    {
+      "arm": "C",
+      "epochs": 2,
+      "checkpoint_selected": true,
+      "test_rows_aligned": true,
+      "test_adjacent_pairs": 5,
+      "finite_change_metrics": true
+    }
+  ]
+}

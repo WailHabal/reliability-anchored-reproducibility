@@ -1,0 +1,7 @@
+model_development_seed: 42
+corrected_cv_base_seed: 4200
+corrected_08cV2_bootstrap_seed: 20260609
+rater_mechanistic_s6_bootstrap_seed: 20260724
+high_masi_patient_block_permutation_seed: 20260741
+temporal_patient_block_permutation_seed: 20260753
+seed_43_44_note: Include only if these runs are confirmed to contribute to frozen provenance; do not generate solely for deposition.

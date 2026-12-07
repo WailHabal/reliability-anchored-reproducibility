@@ -1,0 +1,91 @@
+run_tag: R203_E1_region_guided_tailaware_seed42
+seed: 42
+model:
+  architecture: E1_region_guided_multiview_tailaware
+  backbone: convnextv2_base.fcmae
+  image_size: 320
+  roi_boxes:
+    F_front:
+    - 0.12
+    - 0.02
+    - 0.88
+    - 0.3
+    RM_front:
+    - 0.5
+    - 0.22
+    - 0.92
+    - 0.74
+    RM_right:
+    - 0.12
+    - 0.23
+    - 0.88
+    - 0.76
+    LM_front:
+    - 0.08
+    - 0.22
+    - 0.5
+    - 0.74
+    LM_left:
+    - 0.12
+    - 0.23
+    - 0.88
+    - 0.76
+    C_front:
+    - 0.3
+    - 0.66
+    - 0.7
+    - 0.94
+  region_heads: region_specific
+  regional_output: softplus_nonnegative
+  final_regression_output: region_sum
+  high20_risk_head: true
+  malar_pooling: mean of frontal and ipsilateral malar features
+  pretrained: true
+training:
+  batch_size: 8
+  max_epochs: 250
+  optimizer: AdamW
+  lr_backbone: 5.0e-05
+  lr_heads: 0.001
+  weight_decay: 0.0001
+  grad_clip: 1.0
+  earlystop_patience_composite: 20
+  amp: true
+loss:
+  total_regression: weighted_huber
+  huber_beta: 1.0
+  lambda_region: 0.3
+  risk_loss: BCEWithLogitsLoss
+  high20_pos_weight: 5.0
+  lambda_risk: 0.3
+  reliability_s0: 4.0
+  reliability_clip:
+  - 0.5
+  - 1.5
+  final_weight_clip:
+  - 0.5
+  - 6.0
+  severity_weights:
+    low: 1.0
+    medium: 1.5
+    high: 3.0
+checkpointing:
+  primary_score: val_rmse + 0.3 * val_tail_mae
+  selected_for_test: best_composite
+  test_set_role: locked holdout confirmation only; not used for checkpoint/threshold/lambda/ROI
+    decisions
+  save:
+  - best_rmse
+  - best_tail_mae
+  - best_composite
+  - best_high_recall
+  - last
+  tail_definition: MASI >15 or upper-quartile validation MASI, whichever gives larger
+    evaluable subset
+source_script: training_script_R203_E1_region_guided_taila_716e1dbc.py
+sampler:
+  type: patient-level severity-balanced
+  bin_probabilities:
+    low: 0.3333333333333333
+    medium: 0.3333333333333333
+    high: 0.3333333333333333
